@@ -1,7 +1,7 @@
 
 
 **Amazon-Sales-PowerBI-Dashboard**
-![Dashboard Preview](Dashboard-preview.png)
+
 # About This Project
 Power BI dashboard for Amazon sales data analysis.
 
